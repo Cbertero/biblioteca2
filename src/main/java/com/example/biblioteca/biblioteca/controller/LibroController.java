@@ -23,7 +23,7 @@ public class LibroController {
     public Libro agregarLibro (@RequestBody Libro libro){
     return libroService.saveLibro(libro);
 }
-@GetMapping ("{id}")
+@GetMapping ("/{id}")
     public Libro buscarLibro (@PathVariable int id){
     return libroService.getLibroId(id);
 
@@ -36,6 +36,21 @@ public class LibroController {
 @DeleteMapping("{id}")
     public String eliminarLibro (@PathVariable int id){
     return libroService.deleteLibro(id);
+}
+
+@GetMapping ("/total")
+    public int totalLibro (){
+    return libroService.totalLibros();
+}
+
+@GetMapping ("/isbn/{isbn}")
+    public Libro  buscarLibroIsbn (@PathVariable String isbn){
+        return libroService.getLibroIsbn(isbn);
+}
+@GetMapping ("/conteo/{fechaPublicacion}")
+    public int contarLibrosPorAnios (@PathVariable int fechaPublicacion){
+    int total = libroService.contarLibros(fechaPublicacion);
+    return total;
 }
 
 }

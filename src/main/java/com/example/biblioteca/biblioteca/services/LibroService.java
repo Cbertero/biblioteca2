@@ -37,4 +37,18 @@ public String deleteLibro (int id){
        return "Producto Eliminado";
 
 }
+
+public int totalLibros(){
+        return libroRepository.totalLibros();
+
+}
+
+public Libro getLibroIsbn (String isbn){
+    return libroRepository.buscarPorIsbn(isbn);
+}
+public int contarLibros (int anio){
+        return  libroRepository.contarLibros(anio);
+
+}
+
 }
