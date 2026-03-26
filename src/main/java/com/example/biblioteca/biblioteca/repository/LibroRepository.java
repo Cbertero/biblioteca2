@@ -3,10 +3,15 @@ package com.example.biblioteca.biblioteca.repository;
 import com.example.biblioteca.biblioteca.model.Libro;
 import org.springframework.stereotype.Repository;
 
+<<<<<<< HEAD
 import java.util.Comparator;
 import java.util.List;
 import java.util.ArrayList;
 import java.util.stream.Collectors;
+=======
+import java.util.List;
+import java.util.ArrayList;
+>>>>>>> 763f87036b39f61f4481c7ff01f8fdb410823156
 
 @Repository
 
@@ -24,7 +29,11 @@ public class LibroRepository {
     listaLibros.add(new Libro(7, "9780321127426", "Effective Java", "AddisonWesley", 2008, "Joshua Bloch"));
     listaLibros.add(new Libro(8, "9780134685991", "Clean Architecture", "Prentice 2 ESCUELA DE ADMINISTRACIÓN Y NEGOCIOS Hall", 2017, "Robert C. Martin"));
     listaLibros.add(new Libro(9, "9780201633610", "Design Patterns", "AddisonWesley", 1994, "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides"));
+<<<<<<< HEAD
     listaLibros.add(new Libro(10, "9780132350884", "Clean Code", "Prentice Hall",2026, "Robert C. Martin"));
+=======
+    listaLibros.add(new Libro(10, "9780132350884", "Clean Code", "Prentice Hall",2020, "Robert C. Martin"));
+>>>>>>> 763f87036b39f61f4481c7ff01f8fdb410823156
     }
 
     public List<Libro> obtenerLibros(){
@@ -100,6 +109,7 @@ public class LibroRepository {
     }
     return contador;
 }
+<<<<<<< HEAD
     public Libro buscarPorAutor(String autor) {
         for (Libro libro: listaLibros){
             if (libro.getAutor().equals(autor)){
@@ -139,5 +149,8 @@ public class LibroRepository {
                 .sorted(Comparator.comparingInt(Libro::getFechaPublicacion))
                 .collect(Collectors.toList());
     }
+=======
+
+>>>>>>> 763f87036b39f61f4481c7ff01f8fdb410823156
 
 }

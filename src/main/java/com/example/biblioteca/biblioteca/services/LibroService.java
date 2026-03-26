@@ -50,6 +50,7 @@ public int contarLibros (int anio){
         return  libroRepository.contarLibros(anio);
 
 }
+<<<<<<< HEAD
 public Libro getAutor(String autor){
         return libroRepository.buscarPorAutor(autor);
 
@@ -68,3 +69,7 @@ public List<Libro> listarCronologicamente(){
 
 }
 }
+=======
+
+}
+>>>>>>> 763f87036b39f61f4481c7ff01f8fdb410823156

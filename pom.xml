@@ -45,6 +45,7 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+<<<<<<< HEAD
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-validation</artifactId>
@@ -52,6 +53,10 @@
 	</dependencies>
 
 
+=======
+	</dependencies>
+
+>>>>>>> 763f87036b39f61f4481c7ff01f8fdb410823156
 	<build>
 		<plugins>
 			<plugin>
