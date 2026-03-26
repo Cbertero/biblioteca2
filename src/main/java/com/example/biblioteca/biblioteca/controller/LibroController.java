@@ -3,7 +3,10 @@ package com.example.biblioteca.biblioteca.controller;
 
 import com.example.biblioteca.biblioteca.model.Libro;
 import com.example.biblioteca.biblioteca.services.LibroService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,8 +23,9 @@ public class LibroController {
     return libroService.getLibros();
  }
 @PostMapping
-    public Libro agregarLibro (@RequestBody Libro libro){
-    return libroService.saveLibro(libro);
+public ResponseEntity<Libro> agregarLibro(@Valid @RequestBody Libro libro) {
+    Libro nuevoLibro = libroService.saveLibro(libro);
+    return ResponseEntity.status(HttpStatus.CREATED).body(nuevoLibro);
 }
 @GetMapping ("/id/{id}")
     public Libro buscarLibro (@PathVariable int id){
